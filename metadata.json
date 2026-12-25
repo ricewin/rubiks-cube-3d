@@ -1,0 +1,6 @@
+{
+  "name": "ルービック3D",
+  "description": "3Dグラフィックスで直感的に操作して楽しめるルービックキューブパズルゲーム（2×2・3×3・4×4対応、自動シャッフル・タイマー・ヒント・自動解法付き）",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
